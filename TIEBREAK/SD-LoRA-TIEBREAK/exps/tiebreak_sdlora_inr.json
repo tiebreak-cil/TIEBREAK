@@ -1,0 +1,40 @@
+{
+    "prefix": "reproduce",
+    "dataset": "imagenetr",
+    "memory_size": 0,
+    "memory_per_class": 0,
+    "fixed_memory": false,
+    "shuffle": true,
+    "init_cls": 5,
+    "increment": 5,
+    "model_name": "tiebreak_sdlora",
+    "backbone_type": "vit_base_patch16_224",
+    "device": [
+        "0"
+    ],
+    "optimizer": "adam",
+    "scheduler": "constant",
+    "filepath": "./ImageNetR3/",
+    "seed": [
+        1993
+    ],
+    "init_epoch": 20,
+    "init_lr": 0.01,
+    "init_milestones": [
+        10000
+    ],
+    "init_lr_decay": 0,
+    "init_weight_decay": 0.0005,
+    "epochs": 20,
+    "lrate": 0.01,
+    "milestones": [
+        10000
+    ],
+    "lrate_decay": 0,
+    "batch_size": 64,
+    "weight_decay": 0.0002,
+    "use_gmm_delta": true,
+    "use_arbitration": true,
+    "proj_dim": 10000,
+    "rp_ridge_lambda": 2.0
+}
